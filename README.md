@@ -1,0 +1,2 @@
+# ClassiCore-Predictive-Modeling-with-Logistic-Regression
+ClassiCore is a machine learning project built around Logistic Regression, one of the most powerful and interpretable classification algorithms. Designed in Python using Jupyter Notebook, this project demonstrates how binary outcomes—like predicting customer churn, disease diagnosis, or loan approval—can be modeled with precision and clarity.
